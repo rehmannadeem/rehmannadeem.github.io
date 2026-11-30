@@ -75,9 +75,12 @@ class CVPage:
     def link(label, url):
         return f'<a href={quoteattr(url)} color="{GREEN}"><u>{escape(label)}</u></a>'
 
-    def paragraph(self, text, *, font='PortfolioSans', size=10.9, leading=14.9, after=4.5, color=INK):
-        style = ParagraphStyle('copy', fontName=font, fontSize=size, leading=leading, textColor=colors.HexColor(color))
-        paragraph = Paragraph(text, style)
+    def paragraph(self, text, *, font='PortfolioSans', size=10.9, leading=14.9, after=4.5, color=INK, bullet=False):
+        style = ParagraphStyle(
+            'copy', fontName=font, fontSize=size, leading=leading, textColor=colors.HexColor(color),
+            leftIndent=12 if bullet else 0, bulletIndent=1, bulletFontName='PortfolioSans', bulletFontSize=9
+        )
+        paragraph = Paragraph(text, style, bulletText='•' if bullet else None)
         _, height = paragraph.wrap(CONTENT_WIDTH, PAPER_HEIGHT)
         self.top -= height
         paragraph.drawOn(self.canvas, MARGIN, self.top)
