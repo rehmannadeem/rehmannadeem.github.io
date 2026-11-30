@@ -190,8 +190,8 @@ h1 em, .section-title em { color: var(--green); font-weight: 400; }
   border-radius: 2px;
   transform-origin: 50% 100%;
 }
-.hour-hand { height: 25%; background: #ecebdc; transform: translateX(-50%) rotate(15deg); }
-.minute-hand { height: 38%; background: var(--gold); transform: translateX(-50%) rotate(180deg); }
+.hour-hand { height: 25%; background: #ecebdc; transform: translateX(-50%) rotate(var(--hour-angle, 15deg)); }
+.minute-hand { height: 38%; background: var(--gold); transform: translateX(-50%) rotate(var(--minute-angle, 180deg)); }
 .pin {
   width: 7%;
   aspect-ratio: 1;
@@ -216,6 +216,7 @@ h1 em, .section-title em { color: var(--green); font-weight: 400; }
 }
 .zones dt { font-weight: 650; }
 .zones dd { color: #e1e8dc; font: .72rem/1.5 var(--mono); text-align: right; }
+.clock-fallback { grid-column: 1 / -1; margin-top: .4rem; color: #e1e8dc; font-size: .78rem; }
 .section { padding-block: clamp(2.85rem, 5.4vw, 5.4rem); border-top: 1px solid var(--line); }
 .section-title {
   margin: 0 0 1.7rem;
@@ -284,6 +285,8 @@ h1 em, .section-title em { color: var(--green); font-weight: 400; }
 }
 .employer { font-weight: 650; }
 .jobs article > p:not(.date, .employer) { max-width: 64ch; }
+.responsibilities { max-width: 64ch; margin-top: .78rem; padding-left: 1.2rem; color: var(--muted); }
+.responsibilities li + li { margin-top: .5rem; }
 .founder { padding-top: 1.25rem; }
 .proof { color: #f6f6e9; background: var(--dark); border-top-color: var(--dark); }
 .proof-grid { gap: 1rem; }

@@ -47,7 +47,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="rule" aria-hidden="true"></span>Remote IT operations &amp; automation</p>
           <h1>I keep business-critical IT running, and <em>automate</em> the routine work around it.</h1>
-          <p class="intro">Nearly 25 years in IT, including 20 years running 24/7 IT and telecom for a live national newsroom. Remote, any time zone.</p>
+          <p class="intro">25 years in IT (since 2001), including 20 years running 24/7 IT and telecom for Geo TV's Lahore bureau. Remote, any time zone.</p>
           <div class="actions" aria-label="Contact and downloads">
             <a class="button primary" href="mailto:nadeem@armans.ai">Email me <span class="arrow" aria-hidden="true">↗</span></a>
             <a class="button" href="cv/Rehman-Nadeem-IT-Operations.pdf" download>Download CV (IT Operations)</a>
@@ -56,7 +56,7 @@
           </div>
         </div>
         <aside class="handover" id="time-zones" aria-labelledby="handover-title">
-          <h2 id="handover-title">Example shift handover</h2>
+          <h2 id="handover-title">Live time</h2>
           <div class="dial" aria-hidden="true">
             <div class="ticks"></div>
             <div class="major-ticks"></div>
@@ -68,21 +68,22 @@
             <i class="minute-hand"></i>
             <i class="pin"></i>
           </div>
-          <p class="home-time"><strong>12:30</strong> <span>Lahore <span class="offset">UTC+5</span></span></p>
+          <p class="home-time"><strong data-zone="Asia/Karachi">12:30</strong> <span>Lahore <span class="offset">UTC+5</span></span></p>
           <dl class="zones">
             <div>
               <dt>New York</dt>
-              <dd>02:30 EST / 03:30 EDT</dd>
+              <dd data-zone="America/New_York">02:30 EST / 03:30 EDT</dd>
             </div>
             <div>
               <dt>London</dt>
-              <dd>07:30 GMT / 08:30 BST</dd>
+              <dd data-zone="Europe/London">07:30 GMT / 08:30 BST</dd>
             </div>
             <div>
               <dt>Dubai</dt>
-              <dd>11:30 GST</dd>
+              <dd data-zone="Asia/Dubai">11:30 GST</dd>
             </div>
           </dl>
+          <p class="clock-fallback">Example shift handover at 12:30 in Lahore.</p>
         </aside>
       </div>
       <section class="section problems" id="problems" aria-labelledby="problems-title">
@@ -153,8 +154,14 @@
               <p class="date">Jun 2006–present</p>
               <h3>Manager IT &amp; Telecom</h3>
               <p class="employer">Geo TV Network, Lahore</p>
-              <p>Run 24/7 IT and telecom for live broadcasts, elections and breaking news. Coordinate incident response, field support and vendor handovers.</p>
-              <p id="training">Trained 500+ field staff for the 2018 general election and 100+ newsroom staff on applications and news systems.</p>
+              <ul class="responsibilities">
+                <li>Run 24/7 IT, network and telecom for the Lahore bureau's live programmes and feeds to the Karachi transmission head office.</li>
+                <li>Set up parallel network, system and telecom links across 3–5 Lahore sites at a time, using multiple carriers for redundancy.</li>
+                <li>Coordinate the network team on Cisco router and switch deployment, configuration and troubleshooting across regions.</li>
+                <li>Support outstation reporters and senior correspondents across Punjab in producing and uploading content.</li>
+                <li>For the 2016–2019 MoJo (mobile journalism) live streaming project, reporters encoded live video on iPhones with Quicklink. Streambox decoded the feeds in Karachi. As a core team member and Punjab lead for training and field support, I trained 100+ reporters.</li>
+                <li id="training">For the 2018 general election, I trained 500+ outstation reporters and stringers across Punjab, plus 100+ newsroom staff on applications.</li>
+              </ul>
             </article>
             <article>
               <p class="date">2003–2006</p>
@@ -235,5 +242,61 @@
         <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </footer>
+    <script>
+      (() => {
+        if (typeof Intl === 'undefined' || !Intl.DateTimeFormat?.prototype.formatToParts) return;
+
+        const clock = document.getElementById('time-zones');
+        const homeOffset = clock.querySelector('.offset');
+        const fallback = clock.querySelector('.clock-fallback');
+        // Intl supplies each city's actual offset, including its own daylight-saving changes.
+        const labels = {
+          'Asia/Karachi': { 'GMT+5': 'UTC+5' },
+          'America/New_York': { 'GMT-5': 'EST', 'GMT-4': 'EDT' },
+          'Europe/London': { 'GMT': 'GMT', 'GMT+0': 'GMT', 'GMT+1': 'BST' },
+          'Asia/Dubai': { 'GMT+4': 'GST' }
+        };
+        let cities;
+        try {
+          cities = Array.from(clock.querySelectorAll('[data-zone]'), output => {
+            const zone = output.dataset.zone;
+            const formatter = new Intl.DateTimeFormat('en-US', {
+              timeZone: zone, hourCycle: 'h23', hour: '2-digit', minute: '2-digit',
+              second: '2-digit', timeZoneName: 'shortOffset'
+            });
+            return { output, zone, formatter };
+          });
+        } catch (error) {
+          if (error instanceof RangeError) return;
+          throw error;
+        }
+
+        function updateClock() {
+          const now = new Date();
+          for (const { output, zone, formatter } of cities) {
+            const parts = Object.fromEntries(formatter.formatToParts(now).map(part => [part.type, part.value]));
+            const time = `${parts.hour}:${parts.minute}`;
+            const label = labels[zone][parts.timeZoneName] ?? parts.timeZoneName;
+            if (zone === 'Asia/Karachi') {
+              output.textContent = time;
+              homeOffset.textContent = label;
+              const minutes = Number(parts.minute) + Number(parts.second) / 60;
+              const hours = Number(parts.hour) % 12 + minutes / 60;
+              clock.style.setProperty('--hour-angle', `${hours * 30}deg`);
+              clock.style.setProperty('--minute-angle', `${minutes * 6}deg`);
+            } else {
+              output.textContent = `${time} ${label}`;
+            }
+          }
+          fallback.hidden = true;
+        }
+
+        updateClock();
+        window.setInterval(updateClock, 30_000);
+        document.addEventListener('visibilitychange', () => {
+          if (!document.hidden) updateClock();
+        });
+      })();
+    </script>
   </body>
 </html>
