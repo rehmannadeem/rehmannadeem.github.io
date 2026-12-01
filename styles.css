@@ -400,3 +400,23 @@ footer { padding: .8rem 0; border-top: 1px solid var(--line); }
   article, .steps li { break-inside: avoid; }
   .proof-grid article > p:not(.status), .proof-grid a, .status { color: var(--ink); }
 }
+
+/* Hands-on labs roadmap */
+.labs { background: var(--light); }
+.labs-intro { max-width: 64ch; margin: 0 0 1.4rem; color: var(--muted); }
+.lab-status {
+  display: inline-block;
+  margin-bottom: .8rem;
+  padding: .18rem .5rem;
+  border: 1px solid #799287;
+  border-radius: 2rem;
+  color: var(--green);
+  font: 600 .72rem/1.4 var(--mono);
+  letter-spacing: .03em;
+  text-transform: uppercase;
+}
+.lab-grid article > .stack { margin-top: .75rem; font: 500 .8rem/1.55 var(--mono); color: var(--green); }
+.problem-grid.lab-grid p.lab-status { margin-top: 0; font-size: .72rem; color: var(--green); }
+@media (min-width: 56rem) {
+  .problem-grid.lab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
