@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Rehman Nadeem | Remote IT Operations &amp; Automation</title>
-    <meta name="description" content="Remote IT operations, support leadership and n8n automation by Rehman Nadeem. Review his newsroom experience, inspect four work samples and download a role-specific CV.">
+    <meta name="description" content="Rehman Nadeem’s IT operations and AI-assisted development portfolio. Explore Armans.AI web projects, Python audits, n8n integrations and a service-desk demo.">
     <meta name="theme-color" content="#f7f5ee">
     <link rel="canonical" href="https://rehmannadeem.github.io/">
     <link rel="icon" href="data:,">
@@ -20,7 +20,7 @@
         "jobTitle": "Manager IT & Telecom",
         "homeLocation": {"@type": "Place", "name": "Lahore, Pakistan"},
         "worksFor": {"@type": "Organization", "name": "Geo TV Network"},
-        "knowsAbout": ["IT operations", "Incident management", "Network and systems administration", "n8n workflow automation", "AI-assisted ticket triage"],
+        "knowsAbout": ["IT operations", "Incident management", "Network and systems administration", "n8n workflow automation", "AI-assisted ticket triage", "AI-assisted development", "HTML", "CSS", "JavaScript", "Python", "Next.js", "TypeScript", "GraphQL", "Retrieval-augmented generation"],
         "sameAs": [
           "https://github.com/rehmannadeem",
           "https://www.linkedin.com/in/rehman-nadeem-1b4002390/",
@@ -37,6 +37,7 @@
         <nav aria-label="Main navigation">
           <a href="#problems">Problems I solve</a>
           <a href="#experience">Experience</a>
+          <a href="#development">Development</a>
           <a href="#proof">Proof</a>
           <a class="nav-contact" href="#contact">Contact</a>
         </nav>
@@ -163,6 +164,11 @@
                 <li id="training">For the 2018 general election, I trained 500+ outstation reporters and stringers across Punjab, plus 100+ newsroom staff on applications.</li>
               </ul>
             </article>
+            <article id="armans">
+              <h3>Founder, <a href="https://global.armans.ai/">Armans.AI</a></h3>
+              <p>I turn repeat tasks into software. I define what the user needs, work with AI tools on implementation and check the result against examples. My projects range from routing a website enquiry to finding approved guidance for a support ticket.</p>
+              <a class="evidence" href="#development">Explore my development work →</a>
+            </article>
             <article id="filmazia">
               <p class="date">2003–2006</p>
               <h3>System Administrator</h3>
@@ -180,7 +186,32 @@
               <p class="employer">SkyCom</p>
               <p>Supported the local network, Windows Server, Active Directory, routers and switches.</p>
             </article>
-            <p class="founder">Founder, <a href="https://global.armans.ai/">Armans.AI</a></p>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="development" aria-labelledby="development-title">
+        <div class="wrap split">
+          <h2 class="section-title" id="development-title">Development <em>&amp; AI tools</em></h2>
+          <div class="jobs">
+            <article>
+              <h3>Web development</h3>
+              <p>This portfolio uses HTML for structure, CSS for responsive layouts and JavaScript for the live shift clocks. An Armans.AI website implementation uses React, Next.js and TypeScript to validate enquiry forms and pass them to n8n. It runs on Cloudflare Workers through OpenNext.</p>
+              <a class="evidence" href="https://github.com/rehmannadeem/rehmannadeem.github.io">View this portfolio’s source ↗</a>
+            </article>
+            <article>
+              <h3>Python, APIs &amp; automation</h3>
+              <p>My Python storefront audit reads product data and generates CSV and HTML reports. My n8n workflow uses OAuth to query Shopify’s Admin GraphQL API and returns product details as JSON.</p>
+              <a class="evidence" href="#proof">See the working examples →</a>
+            </article>
+            <article>
+              <h3>Generative AI &amp; retrieval</h3>
+              <p>My service-desk demo uses the OpenAI API to triage a synthetic support ticket. It searches approved articles with PostgreSQL and pgvector in Supabase, shows the source to a technician and leaves the decision with a person.</p>
+              <a class="evidence" href="#service-desk">Inspect the service-desk tests →</a>
+            </article>
+            <article>
+              <h3>My development environment</h3>
+              <p>I use VS Code and Google Antigravity for AI-assisted development, GitHub for code and version history, ChatGPT and Claude for implementation and review, and Gemini for research. I use NotebookLM to work through source material and Obsidian to keep project decisions and technical notes.</p>
+            </article>
           </div>
         </div>
       </section>
@@ -192,6 +223,7 @@
               <p class="status">Working V1, synthetic data</p>
               <h3>MSP Service Desk V1</h3>
               <p>Follow a synthetic ticket from AI-assisted triage to dispatcher approval. The technician sees a source for the suggested fix or escalates the ticket when approved guidance is missing.</p>
+              <p class="stack">Next.js · TypeScript · OpenAI API · Supabase · pgvector</p>
               <a href="https://github.com/rehmannadeem/armans-msp-service-desk/blob/main/docs/ACCEPTANCE-TESTS.md">Read the acceptance tests <span aria-hidden="true">↗</span></a>
             </article>
             <article id="casebook">
@@ -204,12 +236,14 @@
               <p class="status">Development store</p>
               <h3>Shopify SupportOps</h3>
               <p>Inspect the n8n workflow that authenticates to Shopify and reads product data through its Admin GraphQL API. The published example covers a read-only product lookup.</p>
+              <p class="stack">n8n · OAuth · Shopify Admin GraphQL · JSON</p>
               <a href="https://github.com/rehmannadeem/armans-shopify-supportops">Inspect the n8n workflow <span aria-hidden="true">↗</span></a>
             </article>
             <article id="agent-ready">
               <p class="status">Open source</p>
               <h3>Agent-Ready Audit</h3>
               <p>A Python tool checks what a shopping agent can read on a storefront. Its report shows which checks ran, what they found and where evidence was unavailable.</p>
+              <p class="stack">Python · JSON-LD · CSV · HTML</p>
               <a href="https://github.com/rehmannadeem/agent-ready">Explore the audit tool <span aria-hidden="true">↗</span></a>
             </article>
           </div>
@@ -222,6 +256,8 @@
             <li>M.Sc. Computer Science, Preston Institute (2006)</li>
             <li>B.Com <span>University of the Punjab</span></li>
             <li>Microsoft Certified Professional <span>2002, historical</span></li>
+            <li>Tools for Data Science <span>IBM · completed September 2025</span></li>
+            <li>Continuing development <span>Learning materials include JavaScript, React, Tailwind CSS, SQL and Python data analysis.</span></li>
           </ul>
         </div>
       </section>

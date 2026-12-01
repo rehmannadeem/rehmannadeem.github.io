@@ -4,7 +4,7 @@ from geo_tv import write_geo_tv
 
 TITLE = 'Remote IT Operations / Support Lead'
 FILENAME = 'Rehman-Nadeem-IT-Operations.pdf'
-SECTION_SPACING = 6
+SECTION_SPACING = 3
 
 
 def write(page):
@@ -16,18 +16,19 @@ def write(page):
     )
     page.section('Experience')
     write_geo_tv(page)
+    page.paragraph('<b>Founder, </b>' + page.link('Armans.AI', 'https://global.armans.ai/')
+                   + ' | Python audits, n8n integrations and web tools in HTML, CSS and JavaScript.', after=4)
     page.item(
         'System Administrator | Filmazia TV / Leo Communications | 2003-2006',
-        'Administered Windows Server and a 20 TB SCSI storage system shared by Macintosh editing '
-        'suites, animation and broadcast uplink/download teams over a gigabit network. Configured '
+        'Managed Windows Server and 20 TB SCSI storage for Macintosh editing '
+        'suites, animation and uplink/download teams on a gigabit network. Configured '
         'RAID 0 (striping), RAID 1 (mirroring), RAID 3 (dedicated parity) and RAID 5 (distributed '
-        'parity) to match each department’s throughput, usable capacity and disk-failure tolerance.'
+        'parity) for throughput, usable capacity and fault tolerance.'
     )
     page.item(
         'Associate Network/System Administrator | SkyCom | 2001-2003',
         'Supported Windows Server, Active Directory, routers and switches. Diagnosed LAN and workstation faults.'
     )
-    page.paragraph('Founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + '.', after=1)
     page.section('Core skills')
     page.paragraph(
         'Cisco routing and switching, LAN/WAN, VLANs, multi-carrier connectivity, Windows Server, '

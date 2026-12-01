@@ -101,7 +101,7 @@ class CVPage:
     def education(self, degree):
         self.section('Education and certification')
         self.paragraph(escape(degree) + ' &nbsp;|&nbsp; B.Com, University of the Punjab', after=1.4)
-        self.paragraph('Microsoft Certified Professional (2002, historical).', after=0)
+        self.paragraph('Microsoft Certified Professional (2002, historical). IBM Tools for Data Science (2025).', after=0)
 
     def finish(self):
         if self.top < 30:

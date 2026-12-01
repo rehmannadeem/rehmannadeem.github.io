@@ -287,7 +287,7 @@ h1 em, .section-title em { color: var(--green); font-weight: 400; }
 .jobs article > p:not(.date, .employer) { max-width: 64ch; }
 .responsibilities { max-width: 64ch; margin-top: .78rem; padding-left: 1.2rem; color: var(--muted); }
 .responsibilities li + li { margin-top: .5rem; }
-.founder { padding-top: 1.25rem; }
+.jobs .evidence { margin-top: .55rem; }
 .proof { color: #f6f6e9; background: var(--dark); border-top-color: var(--dark); }
 .proof-grid { gap: 1rem; }
 .proof-grid article {
@@ -310,6 +310,7 @@ h1 em, .section-title em { color: var(--green); font-weight: 400; }
 }
 .proof-grid h3 { font-size: clamp(1.55rem, 2.4vw, 2rem); }
 .proof-grid article > p:not(.status) { color: #dde6d9; max-width: 60ch; }
+.proof-grid article > .stack { font: 500 .83rem/1.55 var(--mono); margin-block: .75rem .2rem; }
 .proof-grid a { color: #f5d192; }
 .proof-grid a:focus-visible { outline-color: #f5d192; }
 .credentials { list-style: none; padding: 0; }

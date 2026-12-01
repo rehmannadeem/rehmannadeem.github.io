@@ -14,6 +14,7 @@ def write(page):
         "routine support work with input checks, failure handling and a human approval step."
     )
     page.section('Selected technical work')
+    page.paragraph('Founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + ' | AI-assisted web development and workflow integration.', after=3)
     page.item(
         page.link('Shopify SupportOps', 'https://github.com/rehmannadeem/armans-shopify-supportops')
         + ' | Development store',
@@ -22,17 +23,17 @@ def write(page):
     page.item(
         page.link('MSP Service Desk V1', 'https://github.com/rehmannadeem/armans-msp-service-desk/blob/main/docs/ACCEPTANCE-TESTS.md')
         + ' | Working V1, synthetic data',
-        'AI proposes a route for dispatcher approval. A technician sees cited, approved guidance '
-        'or escalates the ticket. The acceptance tests cover both paths.'
+        'OpenAI triage with dispatcher approval. Supabase PostgreSQL and pgvector retrieve cited '
+        'guidance or leave the ticket for escalation.'
     )
     page.item(
         page.link('Agent-Ready Audit', 'https://github.com/rehmannadeem/agent-ready') + ' | Open source',
         'Python checks public storefront data. HTML and CSV batch reports flag gaps in coverage.'
     )
-    page.section('Tools and approach')
+    page.section('Development and AI tools')
     page.paragraph(
-        'n8n, HTTP APIs, OAuth, Shopify Admin GraphQL, Python, PostgreSQL and retrieval from '
-        'approved knowledge. I design input checks, retry limits, failure alerts and run logs.'
+        'Web: HTML, CSS, JavaScript, React, Next.js and TypeScript. AI-assisted development: VS Code, '
+        'Google Antigravity, ChatGPT and Claude. Research and learning: Gemini and NotebookLM.'
     )
     page.section('Operations experience')
     write_geo_tv(page)
@@ -42,5 +43,4 @@ def write(page):
         'Macintosh editing suites, animation and broadcast transfer teams shared media over a gigabit network.', after=2
     )
     page.paragraph('<b>Associate Network/System Administrator</b> | SkyCom | 2001-2003', after=2)
-    page.paragraph('Founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + '.', after=1)
     page.education('M.Sc. Computer Science, Preston Institute (2006)')
