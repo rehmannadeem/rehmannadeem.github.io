@@ -22,8 +22,8 @@ def write(page):
     page.item(
         page.link('MSP Service Desk V1', 'https://github.com/rehmannadeem/armans-msp-service-desk/blob/main/docs/ACCEPTANCE-TESTS.md')
         + ' | Working V1, synthetic data',
-        'OpenAI triage with dispatcher approval. Supabase PostgreSQL and pgvector retrieve cited '
-        'guidance or leave the ticket for escalation.'
+        'OpenAI triage with dispatcher approval. PostgreSQL row-level security isolates tenant data. '
+        'Supabase and pgvector return approved guidance or flag a ticket for escalation.'
     )
     page.item(
         page.link('Agent-Ready Audit', 'https://github.com/rehmannadeem/agent-ready') + ' | Open source',
@@ -31,13 +31,13 @@ def write(page):
     )
     page.section('Development and AI tools')
     page.paragraph(
-        'Web: HTML, CSS, JavaScript, React, Next.js and TypeScript. AI-assisted development: VS Code, '
+        'Web: HTML, CSS, JavaScript, React, Next.js and TypeScript. AI-assisted development: Codex, VS Code, '
         'Google Antigravity, ChatGPT and Claude. Research and learning: Gemini and NotebookLM.'
     )
     page.section('Professional experience')
     write_geo_tv(page)
     page.item('Co-founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + ' | 2025–present',
-              'Lead technical design and acceptance for AI-assisted websites, support workflows and Python audit tools.')
+              'Lead AI solution architecture and spec-driven development. Map workflows, define acceptance tests and review AI-generated changes before release.')
     page.paragraph('<b>System Administrator</b> | Filmazia TV / Leo Communications | 2003-2006', after=2)
     page.paragraph(
         'Matched RAID 0, 1, 3 and 5 layouts to departmental needs on a 20 TB SCSI system. '

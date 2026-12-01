@@ -17,7 +17,7 @@ def write(page):
     page.section('Experience')
     write_geo_tv(page)
     page.paragraph('<b>Co-founder, </b>' + page.link('Armans.AI', 'https://global.armans.ai/')
-                   + ' | 2025–present. Python audits, n8n integrations and web tools in HTML, CSS and JavaScript.', after=4)
+                   + ' | 2025–present. Design support workflows, specify access controls and verify AI-assisted changes against acceptance tests.', after=4)
     page.item(
         'System Administrator | Filmazia TV / Leo Communications | 2003-2006',
         'Managed Windows Server and 20 TB SCSI storage for Macintosh editing '
@@ -33,7 +33,7 @@ def write(page):
     page.paragraph(
         'Cisco routing and switching, LAN/WAN, VLANs, multi-carrier connectivity, Windows Server, '
         'Active Directory, DNS, DHCP, latency troubleshooting, live video contribution (Quicklink, '
-        'Streambox), incident management, vendor management, SOPs, user training.'
+        'Streambox), incident management, vendor management, SOPs, user training. Development: Python, n8n, HTML, CSS and JavaScript.'
     )
     page.section('Selected work')
     page.item(

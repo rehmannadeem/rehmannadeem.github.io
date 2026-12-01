@@ -167,15 +167,17 @@
             <article id="armans">
               <p class="date">2025–present</p>
               <h3>Co-founder, <a href="https://global.armans.ai/">Armans.AI</a></h3>
-              <p class="employer">AI-assisted development &amp; business automation</p>
-              <p>I began building Armans.AI in 2025 alongside my wife, its founder. I lead the technical work from the original business problem through design and acceptance. I map the manual steps, decide what the software can do, and test where a person needs to take over.</p>
+              <p class="employer">AI solution architecture &amp; business automation</p>
+              <p>I began building Armans.AI in 2025 alongside my wife, its founder. As the solution architect, I start with the person doing the work. I trace one real task from input to decision, find where it breaks down and define what a successful result looks like.</p>
+              <p><strong>Spec-driven development.</strong> Before implementation, I write a build specification that maps the workflow, system components, API inputs and outputs, data access rules and human approval points. I turn the expected behaviour and failure cases into acceptance tests that a reviewer can repeat.</p>
+              <p><strong>AI-assisted implementation.</strong> I use conversational prototyping (vibe coding) to explore an interaction. For product work, I give Codex a scoped change and its acceptance criteria. I use ChatGPT and Claude to analyse requirements and review alternatives, then inspect the proposed changes and test results before accepting the work.</p>
               <ul class="responsibilities">
                 <li><strong>Website enquiries.</strong> For an Armans.AI website, I worked with React, Next.js and TypeScript to turn a visitor’s enquiry into a structured submission. The server validates the form before passing it to an n8n workflow. The application runs on Cloudflare Workers through OpenNext.</li>
-                <li><strong>Service-desk decisions.</strong> I designed a synthetic-ticket demo to help a dispatcher assign a ticket and a technician decide which guidance to trust. The OpenAI API suggests a route for dispatcher approval. Supabase, PostgreSQL and pgvector retrieve approved articles for a cited answer or a human escalation. <a href="#service-desk">See the acceptance tests</a>.</li>
+                <li><strong>Service-desk decisions.</strong> In my synthetic-ticket demo, the OpenAI API suggests a route and a dispatcher approves it. Supabase Auth identifies the user, and PostgreSQL row-level security restricts access by organisation. The retrieval layer uses pgvector to search approved articles. In acceptance testing, a VPN ticket produced a cited runbook. An unrelated battery ticket produced no guidance, and the audit trail recorded the technician’s escalation. <a href="https://github.com/rehmannadeem/armans-msp-service-desk/blob/main/docs/ARCHITECTURE.md">System design</a> · <a href="https://github.com/rehmannadeem/armans-msp-service-desk/blob/main/docs/ACCEPTANCE-TESTS.md">Acceptance tests</a>.</li>
                 <li><strong>Shopify product lookup.</strong> To replace a manual product search, I built an n8n workflow that obtains a temporary OAuth token, queries the Shopify Admin GraphQL API and returns product details as JSON. I verified the read-only workflow on a development store. <a href="#shopify">See the workflow</a>.</li>
                 <li><strong>Storefront audits.</strong> My Python tool checks which product details a shopping agent can read. It writes CSV and HTML reports and identifies checks it could not complete, so a reviewer can distinguish a missing field from an unreadable page. <a href="#agent-ready">See the audit tool</a>.</li>
               </ul>
-              <p><strong>How I use generative AI.</strong> I use ChatGPT and Claude to turn requirements into code, review changes and work through test cases. I use VS Code and Google Antigravity during development, Gemini for targeted research, and NotebookLM to study source material. GitHub holds the code and test history. I record design decisions in Obsidian.</p>
+              <p><strong>Design documentation.</strong> I record decisions in Obsidian and keep architecture diagrams, workflow descriptions and acceptance results alongside the code in GitHub. A reviewer can follow a requirement through to the test that demonstrates it.</p>
             </article>
             <article id="filmazia">
               <p class="date">2003–2006</p>
@@ -218,7 +220,7 @@
             </article>
             <article>
               <h3>My development environment</h3>
-              <p>I use VS Code and Google Antigravity for AI-assisted development, GitHub for code and version history, ChatGPT and Claude for implementation and review, and Gemini for research. I use NotebookLM to work through source material and Obsidian to keep project decisions and technical notes.</p>
+              <p>I use Codex, VS Code and Google Antigravity for AI-assisted development, GitHub for code and version history, ChatGPT and Claude for implementation and review, and Gemini for research. I use NotebookLM to work through source material and Obsidian to keep project decisions and technical notes.</p>
             </article>
           </div>
         </div>
