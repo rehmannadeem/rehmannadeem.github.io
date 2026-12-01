@@ -75,7 +75,7 @@ class CVPage:
     def link(label, url):
         return f'<a href={quoteattr(url)} color="{GREEN}"><u>{escape(label)}</u></a>'
 
-    def paragraph(self, text, *, font='PortfolioSans', size=10.9, leading=14.9, after=4.5, color=INK, bullet=False):
+    def paragraph(self, text, *, font='PortfolioSans', size=10.9, leading=13.5, after=3.5, color=INK, bullet=False):
         style = ParagraphStyle(
             'copy', fontName=font, fontSize=size, leading=leading, textColor=colors.HexColor(color),
             leftIndent=12 if bullet else 0, bulletIndent=1, bulletFontName='PortfolioSans', bulletFontSize=9
@@ -96,7 +96,7 @@ class CVPage:
 
     def item(self, title, description):
         self.paragraph(title, font='PortfolioBold', size=10.9, leading=14, after=1.6)
-        self.paragraph(description, after=6.8)
+        self.paragraph(description, after=5)
 
     def education(self, degree):
         self.section('Education and certification')

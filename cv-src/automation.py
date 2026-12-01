@@ -4,7 +4,7 @@ from geo_tv import write_geo_tv
 
 TITLE = 'IT Automation Engineer (n8n)'
 FILENAME = 'Rehman-Nadeem-Automation.pdf'
-SECTION_SPACING = 9
+SECTION_SPACING = 6
 
 
 def write(page):
@@ -37,6 +37,10 @@ def write(page):
     page.section('Operations experience')
     write_geo_tv(page)
     page.paragraph('<b>System Administrator</b> | Filmazia TV / Leo Communications | 2003-2006', after=2)
+    page.paragraph(
+        'Matched RAID 0, 1, 3 and 5 layouts to departmental needs on a 20 TB SCSI system. '
+        'Macintosh editing suites, animation and broadcast transfer teams shared media over a gigabit network.', after=2
+    )
     page.paragraph('<b>Associate Network/System Administrator</b> | SkyCom | 2001-2003', after=2)
     page.paragraph('Founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + '.', after=1)
     page.education('M.Sc. Computer Science, Preston Institute (2006)')
