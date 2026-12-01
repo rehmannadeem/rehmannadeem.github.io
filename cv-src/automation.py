@@ -17,7 +17,7 @@ def write(page):
     page.item(
         page.link('Shopify SupportOps', 'https://github.com/rehmannadeem/armans-shopify-supportops')
         + ' | Development store',
-        'Built an n8n workflow using a temporary OAuth token for a read-only Shopify Admin GraphQL product lookup.'
+        'Built a read-only Shopify Admin GraphQL product lookup in n8n using a temporary OAuth token.'
     )
     page.item(
         page.link('MSP Service Desk V1', 'https://github.com/rehmannadeem/armans-msp-service-desk/blob/main/docs/ACCEPTANCE-TESTS.md')
@@ -44,4 +44,5 @@ def write(page):
         'Macintosh editing suites, animation and broadcast transfer teams shared media over a gigabit network.', after=2
     )
     page.paragraph('<b>Associate Network/System Administrator</b> | SkyCom | 2001-2003', after=2)
+    page.paragraph('24/7 ISP support. Configured Windows 2000 Active Directory for 30+ PCs, with DNS and DHCP.', after=1)
     page.education('M.Sc. Computer Science, Preston Institute (2006)')

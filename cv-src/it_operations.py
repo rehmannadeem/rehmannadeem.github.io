@@ -27,7 +27,7 @@ def write(page):
     )
     page.item(
         'Associate Network/System Administrator | SkyCom | 2001-2003',
-        'Supported Windows Server, Active Directory, routers and switches. Diagnosed LAN and workstation faults.'
+        '24/7 ISP support with the Cisco team. Configured Windows 2000 Advanced Server, DNS and DHCP. Joined 30+ PCs to Active Directory and applied departmental settings.'
     )
     page.section('Core skills')
     page.paragraph(
