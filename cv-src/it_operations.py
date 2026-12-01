@@ -18,9 +18,10 @@ def write(page):
     write_geo_tv(page)
     page.item(
         'System Administrator | Filmazia TV / Leo Communications | 2003-2006',
-        'Administered Windows Server and 20 TB of shared SCSI storage on a gigabit network. '
-        'Configured RAID 0, 1, 3 and 5 for Macintosh editing suites, animation and broadcast '
-        'uplink and download teams.'
+        'Administered Windows Server and a 20 TB SCSI storage system shared by Macintosh editing '
+        'suites, animation and broadcast uplink/download teams over a gigabit network. Configured '
+        'RAID 0 (striping), RAID 1 (mirroring), RAID 3 (dedicated parity) and RAID 5 (distributed '
+        'parity) to match each department’s throughput, usable capacity and disk-failure tolerance.'
     )
     page.item(
         'Associate Network/System Administrator | SkyCom | 2001-2003',

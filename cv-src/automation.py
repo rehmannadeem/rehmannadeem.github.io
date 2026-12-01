@@ -38,7 +38,8 @@ def write(page):
     write_geo_tv(page)
     page.paragraph('<b>System Administrator</b> | Filmazia TV / Leo Communications | 2003-2006', after=2)
     page.paragraph(
-        'Configured RAID 0, 1, 3 and 5 for 20 TB of shared SCSI storage serving Macintosh workstations.', after=2
+        'Matched RAID 0, 1, 3 and 5 layouts to departmental needs on a 20 TB SCSI system. '
+        'Macintosh editing suites, animation and broadcast transfer teams shared media over a gigabit network.', after=2
     )
     page.paragraph('<b>Associate Network/System Administrator</b> | SkyCom | 2001-2003', after=2)
     page.paragraph('Founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + '.', after=1)
