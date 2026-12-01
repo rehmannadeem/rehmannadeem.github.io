@@ -4,7 +4,7 @@ from geo_tv import write_geo_tv
 
 TITLE = 'Remote IT Operations / Support Lead'
 FILENAME = 'Rehman-Nadeem-IT-Operations.pdf'
-SECTION_SPACING = 9
+SECTION_SPACING = 6
 
 
 def write(page):
@@ -18,7 +18,9 @@ def write(page):
     write_geo_tv(page)
     page.item(
         'System Administrator | Filmazia TV / Leo Communications | 2003-2006',
-        'Managed Windows Server, RAID storage, connectivity and file access for Windows and Mac.'
+        'Administered Windows Server and 20 TB of shared SCSI storage on a gigabit network. '
+        'Configured RAID 0, 1, 3 and 5 for Macintosh editing suites, animation and broadcast '
+        'uplink and download teams.'
     )
     page.item(
         'Associate Network/System Administrator | SkyCom | 2001-2003',
