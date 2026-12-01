@@ -165,9 +165,17 @@
               </ul>
             </article>
             <article id="armans">
-              <h3>Founder, <a href="https://global.armans.ai/">Armans.AI</a></h3>
-              <p>I turn repeat tasks into software. I define what the user needs, work with AI tools on implementation and check the result against examples. My projects range from routing a website enquiry to finding approved guidance for a support ticket.</p>
-              <a class="evidence" href="#development">Explore my development work →</a>
+              <p class="date">2025–present</p>
+              <h3>Co-founder, <a href="https://global.armans.ai/">Armans.AI</a></h3>
+              <p class="employer">AI-assisted development &amp; business automation</p>
+              <p>I began building Armans.AI in 2025 alongside my wife, its founder. I lead the technical work from the original business problem through design and acceptance. I map the manual steps, decide what the software can do, and test where a person needs to take over.</p>
+              <ul class="responsibilities">
+                <li><strong>Website enquiries.</strong> For an Armans.AI website, I worked with React, Next.js and TypeScript to turn a visitor’s enquiry into a structured submission. The server validates the form before passing it to an n8n workflow. The application runs on Cloudflare Workers through OpenNext.</li>
+                <li><strong>Service-desk decisions.</strong> I designed a synthetic-ticket demo to help a dispatcher assign a ticket and a technician decide which guidance to trust. The OpenAI API suggests a route for dispatcher approval. Supabase, PostgreSQL and pgvector retrieve approved articles for a cited answer or a human escalation. <a href="#service-desk">See the acceptance tests</a>.</li>
+                <li><strong>Shopify product lookup.</strong> To replace a manual product search, I built an n8n workflow that obtains a temporary OAuth token, queries the Shopify Admin GraphQL API and returns product details as JSON. I verified the read-only workflow on a development store. <a href="#shopify">See the workflow</a>.</li>
+                <li><strong>Storefront audits.</strong> My Python tool checks which product details a shopping agent can read. It writes CSV and HTML reports and identifies checks it could not complete, so a reviewer can distinguish a missing field from an unreadable page. <a href="#agent-ready">See the audit tool</a>.</li>
+              </ul>
+              <p><strong>How I use generative AI.</strong> I use ChatGPT and Claude to turn requirements into code, review changes and work through test cases. I use VS Code and Google Antigravity during development, Gemini for targeted research, and NotebookLM to study source material. GitHub holds the code and test history. I record design decisions in Obsidian.</p>
             </article>
             <article id="filmazia">
               <p class="date">2003–2006</p>

@@ -4,7 +4,7 @@ from geo_tv import write_geo_tv
 
 TITLE = 'IT Automation Engineer (n8n)'
 FILENAME = 'Rehman-Nadeem-Automation.pdf'
-SECTION_SPACING = 6
+SECTION_SPACING = 3
 
 
 def write(page):
@@ -14,7 +14,6 @@ def write(page):
         "routine support work with input checks, failure handling and a human approval step."
     )
     page.section('Selected technical work')
-    page.paragraph('Founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + ' | AI-assisted web development and workflow integration.', after=3)
     page.item(
         page.link('Shopify SupportOps', 'https://github.com/rehmannadeem/armans-shopify-supportops')
         + ' | Development store',
@@ -35,8 +34,10 @@ def write(page):
         'Web: HTML, CSS, JavaScript, React, Next.js and TypeScript. AI-assisted development: VS Code, '
         'Google Antigravity, ChatGPT and Claude. Research and learning: Gemini and NotebookLM.'
     )
-    page.section('Operations experience')
+    page.section('Professional experience')
     write_geo_tv(page)
+    page.item('Co-founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + ' | 2025–present',
+              'Lead technical design and acceptance for AI-assisted websites, support workflows and Python audit tools.')
     page.paragraph('<b>System Administrator</b> | Filmazia TV / Leo Communications | 2003-2006', after=2)
     page.paragraph(
         'Matched RAID 0, 1, 3 and 5 layouts to departmental needs on a 20 TB SCSI system. '

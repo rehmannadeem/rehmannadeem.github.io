@@ -16,8 +16,8 @@ def write(page):
     )
     page.section('Experience')
     write_geo_tv(page)
-    page.paragraph('<b>Founder, </b>' + page.link('Armans.AI', 'https://global.armans.ai/')
-                   + ' | Python audits, n8n integrations and web tools in HTML, CSS and JavaScript.', after=4)
+    page.paragraph('<b>Co-founder, </b>' + page.link('Armans.AI', 'https://global.armans.ai/')
+                   + ' | 2025–present. Python audits, n8n integrations and web tools in HTML, CSS and JavaScript.', after=4)
     page.item(
         'System Administrator | Filmazia TV / Leo Communications | 2003-2006',
         'Managed Windows Server and 20 TB SCSI storage for Macintosh editing '
