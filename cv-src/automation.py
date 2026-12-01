@@ -37,7 +37,7 @@ def write(page):
     page.section('Professional experience')
     write_geo_tv(page)
     page.item('Co-founder, ' + page.link('Armans.AI', 'https://global.armans.ai/') + ' | 2025–present',
-              'Lead AI solution architecture and spec-driven development. Map workflows, define acceptance tests and review AI-generated changes before release.')
+              'Support founder Sania Yousuf through AI solution architecture and spec-driven development, from client requirements to tested, documented handover.')
     page.paragraph('<b>System Administrator</b> | Filmazia TV / Leo Communications | 2003-2006', after=2)
     page.paragraph(
         'Matched RAID 0, 1, 3 and 5 layouts to departmental needs on a 20 TB SCSI system. '

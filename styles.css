@@ -379,7 +379,7 @@ footer { padding: .8rem 0; border-top: 1px solid var(--line); }
   .offset { display: block; margin-left: 0; }
   .zones { margin: 0; }
   .problem-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem; }
+  .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
   .split { grid-template-columns: minmax(0, .8fr) minmax(0, 1.45fr); }
   .split .section-title { margin-bottom: 0; }
   .section-title em { display: inline; margin: 0; }
