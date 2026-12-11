@@ -16,7 +16,7 @@ def write(page):
     )
     page.section('Experience')
     write_geo_tv(page)
-    page.paragraph('<b>Co-founder, </b>' + page.link('Armans.AI', 'https://global.armans.ai/')
+    page.paragraph('<b>Technical Co-founder, </b>' + page.link('Armans.AI', 'https://global.armans.ai/')
                    + ' | 2025–present. Support founder Sania Yousuf with workflow design, access controls, acceptance tests and documented handover.', after=4)
     page.item(
         'System Administrator | Filmazia TV / Leo Communications | 2003-2006',
