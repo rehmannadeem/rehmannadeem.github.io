@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>AI Mentorship and Goal Planner | Rehman Nadeem</title>
+    <meta
+      name="description"
+      content="Practise three everyday decisions with Rehman Nadeem. Check an AI reply against the facts, then make a personal action plan you can save or print."
+    />
+    <meta name="theme-color" content="#f7f5ee" />
+    <link rel="canonical" href="https://rehmannadeem.github.io/mentorship/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AI Mentorship and Goal Planner | Rehman Nadeem" />
+    <meta
+      property="og:description"
+      content="Would you trust the AI reply? Try three decisions and turn a stalled goal into one practical next step."
+    />
+    <meta property="og:url" content="https://rehmannadeem.github.io/mentorship/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23163c35'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23ebbf77' text-anchor='middle'%3ERN%3C/text%3E%3C/svg%3E"
+    />
+    <style>
+      :root {
+        --ink: #163c35;
+        --paper: #f7f5ee;
+        --accent: #a93719;
+        --mid: #445c56;
+        --rule: #c9d1c7;
+        --wash: #e8eee6;
+        --gold: #fad385;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          17px/1.56 system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      html {
+        scroll-padding-top: 18px;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.19em;
+      }
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      textarea:focus-visible,
+      input:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #da6c32;
+        outline-offset: 4px;
+      }
+      button:disabled {
+        cursor: default;
+      }
+      p {
+        margin: 0.4em 0 1em;
+      }
+      h1,
+      h2,
+      h3,
+      .serif {
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
+        letter-spacing: -0.034em;
+        line-height: 1.06;
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(3.2rem, 5.9vw, 5.65rem);
+        margin: 0.19em 0 0.31em;
+      }
+      h2 {
+        font-size: clamp(2.45rem, 4vw, 3.8rem);
+        margin: 0.34em 0 0.52em;
+      }
+      h3 {
+        font-size: 1.86rem;
+        line-height: 1.16;
+        margin: 0 0 0.48em;
+      }
+      em {
+        color: var(--accent);
+      }
+      .wrap {
+        width: min(1110px, 89%);
+        margin: auto;
+      }
+      .micro {
+        font:
+          700 12px/1.6 ui-monospace,
+          Consolas,
+          monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.105em;
+        color: var(--accent);
+      }
+      .split {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .top {
+        padding: 23px 0;
+        border-bottom: 1px solid var(--rule);
+      }
+      .name {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        font-size: 1.12rem;
+        font-weight: 700;
+        letter-spacing: -0.035em;
+      }
+      .monogram {
+        display: grid;
+        place-items: center;
+        width: 2rem;
+        height: 2rem;
+        padding: 0 0.09rem 0.22rem 0;
+        background: var(--ink);
+        color: var(--paper);
+        border-radius: 50% 50% 50% 12%;
+        font:
+          bold italic 1.23rem/1 Georgia,
+          serif;
+        letter-spacing: -0.11em;
+      }
+      .skip {
+        position: absolute;
+        left: 5%;
+        top: 8px;
+        transform: translateY(-160%);
+        background: white;
+        padding: 8px 12px;
+      }
+      .skip:focus {
+        transform: none;
+      }
+      .top .back {
+        color: #0f5146;
+        margin-left: auto;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .top {
+        column-gap: 28px;
+      }
+      .hero .ghost {
+        margin-left: 6px;
+      }
+      @media (max-width: 460px) {
+        .hero .ghost {
+          margin-left: 0;
+        }
+      }
+      .top nav {
+        display: flex;
+        gap: 28px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+      .top a {
+        text-decoration: none;
+      }
+      .top a:hover {
+        text-decoration: underline;
+      }
+      .hero {
+        padding: clamp(40px, 6vw, 86px) 0;
+        display: grid;
+        grid-template-columns: 1.27fr 1fr;
+        gap: 6%;
+        align-items: center;
+      }
+      .lead {
+        font-size: 1.16rem;
+        max-width: 57ch;
+        line-height: 1.56;
+        color: var(--mid);
+      }
+      .button {
+        display: inline-block;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: white;
+        padding: 12px 20px;
+        border-radius: 5px;
+        font-size: 0.94rem;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      .button:hover {
+        background: #245045;
+      }
+      .ghost {
+        background: transparent;
+        color: var(--ink);
+      }
+      .ghost:hover {
+        background: var(--wash);
+      }
+      .hero .button {
+        margin-top: 11px;
+      }
+      .diagram {
+        background: var(--ink);
+        padding: 30px 30px 20px;
+        border-radius: 5px;
+        color: white;
+        margin: 0;
+      }
+      .diagram .micro,
+      .dark .micro {
+        color: var(--gold);
+      }
+      .diagram svg {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 10px 0 13px;
+      }
+      .diagram figcaption {
+        border-top: 1px solid #698078;
+        padding: 16px 0 0;
+        font-size: 0.91rem;
+        color: #e7efe7;
+      }
+      .diagram .serif {
+        font-size: 1.64rem;
+        line-height: 1.24;
+        margin: 0.7em 0 0.2em;
+      }
+      section {
+        padding: clamp(37px, 5vw, 72px) 0;
+        border-top: 1px solid var(--rule);
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8%;
+      }
+      .cols > div,
+      .hero > * {
+        min-width: 0;
+      }
+      .long {
+        max-width: 64ch;
+      }
+      .row {
+        display: flex;
+        gap: 18px;
+        border-top: 1px solid var(--rule);
+        padding: 20px 0;
+      }
+      .row:first-child {
+        border: none;
+        padding-top: 0;
+      }
+      .row b {
+        color: var(--accent);
+        font-family: Georgia;
+        font-size: 1.6rem;
+        line-height: 1.2;
+        font-weight: 400;
+      }
+      .row strong {
+        display: block;
+        margin-bottom: 3px;
+      }
+      .row p {
+        margin: 0;
+        font-size: 1rem;
+      }
+      .tint {
+        background: var(--wash);
+      }
+      .case {
+        background: white;
+        border: 1px solid var(--rule);
+        padding: clamp(20px, 3.5vw, 42px);
+        border-radius: 5px;
+        box-shadow: 0 9px 24px #17353008;
+        margin-top: 24px;
+      }
+      .case h3 {
+        margin-top: 12px;
+      }
+      .case .cols {
+        gap: 5%;
+        align-items: start;
+      }
+      .records {
+        padding: 0;
+        margin: 0;
+      }
+      .records div {
+        border-top: 1px solid var(--rule);
+        padding: 11px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+      .records dt {
+        color: var(--mid);
+        font-size: 0.94rem;
+      }
+      .records dd {
+        margin: 0;
+        text-align: right;
+        font-weight: 650;
+        font-size: 0.98rem;
+      }
+      .case blockquote {
+        border-left: 3px solid var(--accent);
+        margin: 21px 0 24px;
+        padding: 2px 0 2px 16px;
+        font:
+          italic 1.28rem/1.38 Georgia,
+          serif;
+      }
+      .option {
+        background: #fafbf9;
+        border: 1px solid #b2c2b8;
+        border-radius: 4px;
+        padding: 12px 14px;
+        color: var(--ink);
+        display: block;
+        width: 100%;
+        margin: 8px 0;
+        text-align: left;
+        font-size: 0.98rem;
+        line-height: 1.44;
+      }
+      .option:hover:not(:disabled) {
+        border-color: var(--ink);
+        background: var(--wash);
+      }
+      .option:disabled {
+        color: var(--mid);
+        opacity: 1;
+      }
+      .option.chosen {
+        background: #f9e8d7;
+        border-color: #ae5928;
+        color: #62270d;
+      }
+      .option.best {
+        background: #e1efe1;
+        border-color: #3c7256;
+        color: #184431;
+      }
+      .tiny {
+        font-size: 0.87rem;
+        color: var(--mid);
+      }
+      .again {
+        border: 0;
+        background: none;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        color: var(--mid);
+        padding: 5px;
+        font-size: 0.9rem;
+      }
+      .answer {
+        border-top: 1px solid var(--rule);
+        padding-top: 15px;
+        margin-top: 18px;
+      }
+      .answer .button {
+        margin-top: 7px;
+      }
+      .answer h3 {
+        font-size: 1.42rem;
+      }
+      .answer p {
+        margin: 0.5em 0;
+      }
+      .line {
+        border-top: 1px solid var(--rule);
+        padding: 16px 0;
+      }
+      .line summary {
+        cursor: pointer;
+        font-size: 1.04rem;
+        font-weight: 680;
+      }
+      .line p {
+        margin: 10px 0 0;
+      }
+      .steps {
+        margin-top: 12px;
+      }
+      .dark {
+        background: var(--ink);
+        color: white;
+      }
+      .dark a {
+        color: white;
+      }
+      .dark p {
+        color: #deebe5;
+      }
+      .dark .line {
+        border-color: #67827c;
+      }
+      .proof {
+        font-size: 1.4rem;
+        display: inline-block;
+        margin-bottom: 4px;
+      }
+      .paper {
+        background: white;
+        border: 1px solid var(--rule);
+        padding: clamp(18px, 3.1vw, 39px);
+        border-radius: 5px;
+        margin-top: 22px;
+      }
+      .inputgrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px 25px;
+      }
+      label {
+        display: block;
+        font-size: 0.94rem;
+        font-weight: 650;
+      }
+      textarea {
+        display: block;
+        width: 100%;
+        margin-top: 7px;
+        min-height: 88px;
+        border: 1px solid #a8bbae;
+        border-radius: 4px;
+        font-size: 1rem;
+        line-height: 1.42;
+        color: var(--ink);
+        padding: 10px 12px;
+        font-weight: 400;
+        resize: vertical;
+        background: #fcfcf9;
+      }
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+      .out {
+        white-space: pre-line;
+        overflow-wrap: anywhere;
+        padding: 16px 18px;
+        background: var(--wash);
+        margin: 20px 0 0;
+        border-left: 3px solid var(--ink);
+      }
+      footer {
+        border-top: 1px solid var(--rule);
+        padding: 28px 0;
+        font-size: 0.93rem;
+      }
+      footer nav {
+        display: flex;
+        gap: 17px;
+        flex-wrap: wrap;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 780px) {
+        .hero,
+        .cols,
+        .case .cols,
+        .inputgrid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        .top nav {
+          gap: 14px;
+          flex-wrap: wrap;
+          font-size: 0.85rem;
+        }
+        .top {
+          gap: 10px;
+        }
+        .hero {
+          padding: 38px 0;
+        }
+        .diagram {
+          padding: 20px;
+        }
+        .diagram svg {
+          max-height: 210px;
+        }
+        .wrap {
+          width: 89%;
+        }
+        h1 {
+          font-size: clamp(2.85rem, 10vw, 4.2rem);
+        }
+        .case h3 {
+          font-size: 1.6rem;
+        }
+        .lead {
+          font-size: 1.06rem;
+        }
+        .records div {
+          gap: 10px;
+        }
+        .records dd,
+        .records dt {
+          font-size: 0.91rem;
+        }
+        footer {
+          overflow-wrap: anywhere;
+        }
+        .button {
+          padding: 11px 14px;
+        }
+      }
+      @media print {
+        @page {
+          margin: 16mm;
+        }
+        body {
+          color: #142522;
+          background: white;
+          font-size: 11pt;
+        }
+        .wrap {
+          width: 100%;
+        }
+        .top nav,
+        .button,
+        button,
+        .inputgrid,
+        .diagram,
+        .noprint {
+          display: none !important;
+        }
+        .hero,
+        .cols {
+          display: block;
+        }
+        .hero,
+        section,
+        footer {
+          padding: 12pt 0;
+        }
+        .dark,
+        .tint,
+        .dark p,
+        .dark a,
+        .dark .micro {
+          background: white;
+          color: #142522;
+        }
+        h1 {
+          font-size: 29pt;
+        }
+        h2 {
+          font-size: 21pt;
+        }
+        h3 {
+          font-size: 16pt;
+        }
+        .case,
+        .paper {
+          box-shadow: none;
+          padding: 10pt;
+        }
+        body.printplan header,
+        body.printplan main > *:not(#plan),
+        body.printplan footer,
+        body.printplan #plan .head,
+        body.printplan .paper .tiny {
+          display: none !important;
+        }
+        body.printplan .out {
+          font-size: 13pt;
+          white-space: pre-wrap;
+          border: 0;
+          padding: 0;
+          line-height: 1.55;
+        }
+        body.printplan .paper {
+          border: none;
+          margin: 0;
+          padding: 0;
+        }
+        body.printplan #plan {
+          border: none;
+        }
+        #paperTitle {
+          display: block !important;
+        }
+      }
+      @media (scripting: none) {
+        #restart,
+        .paper .buttons,
+        .paper #result {
+          display: none;
+        }
+      }
+      @media (max-width: 810px) {
+        .top {
+          column-gap: 8px;
+          row-gap: 12px;
+        }
+        .top nav {
+          flex-basis: 100%;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 6px 10px;
+        }
+        .top nav a,
+        .top .back {
+          padding: 4px 0;
+        }
+      }
+      @media (max-width: 520px) {
+        .top {
+          padding: 16px 0 9px;
+        }
+        .top nav,
+        .top .back {
+          font-size: 0.8rem;
+        }
+        .hero .button {
+          margin-left: 0;
+        }
+        .hero .button:first-of-type {
+          margin-right: 4px;
+        }
+      }
+      @media print {
+        .skip,
+        .top .back {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top split">
+      <a class="name" href="/" aria-label="Rehman Nadeem, portfolio home"
+        ><span class="monogram" aria-hidden="true">RN</span>Rehman Nadeem</a
+      ><a href="/#mentorship" class="back">← Portfolio</a>
+      <nav aria-label="Sections">
+        <a href="#method">Approach</a><a href="#try">Exercise</a><a href="#plan">Goal planner</a
+        ><a href="#work">Work</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="wrap hero">
+        <div>
+          <div class="micro">Technology Solutions Architect &nbsp; / &nbsp; AI&nbsp;Mentor</div>
+          <h1>
+            Where did the<br />
+            work <em>stop?</em>
+          </h1>
+          <p class="lead">
+            When a goal stalls, I ask the same question I ask when a live link fails. What was the last step we
+            could confirm?
+          </p>
+          <a class="button" href="#try">Try the workshop decision &nbsp; ↓</a>
+          <a class="button ghost" href="#plan">Open goal planner</a>
+        </div>
+        <figure class="diagram">
+          <div class="micro">A field lesson &nbsp; / &nbsp; Live operations</div>
+          <div class="serif">“The signal left our site.”</div>
+          <svg
+            viewBox="0 0 390 158"
+            role="img"
+            aria-label="A field unit reports a signal, the link is up, but the studio still has to check whether audio and video are usable."
+          >
+            <path fill="none" stroke="#89b2a4" d="M32 72H188" stroke-width="2" />
+            <path fill="none" stroke="#fad385" d="M188 72H352" stroke-width="2" stroke-dasharray="5 6" />
+            <path
+              fill="none"
+              stroke="#bfe4d3"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              d="M42 72H57L61 67 66 85 70 44 76 98 81 53 86 82 92 66 97 72H107L112 62 116 87 122 39 128 101 133 55 139 80 143 70 147 72H187"
+            />
+            <g stroke-width="2.5" stroke="#bfe4d3" fill="#173530">
+              <circle cx="32" cy="72" r="11" />
+              <circle cx="188" cy="72" r="11" />
+              <circle cx="352" cy="72" r="17" stroke="#fad385" />
+            </g>
+            <g stroke-width="2.2" stroke="#bfe4d3" fill="none"><path d="M26 72l4 4 8-9M182 72l4 4 8-9" /></g>
+            <g fill="#eff7f2" font-family="system-ui, sans-serif" font-size="14" font-weight="600">
+              <text x="4" y="117">Field unit</text>
+              <text x="188" y="117" text-anchor="middle">Link</text>
+              <text x="383" y="117" text-anchor="end">Studio</text>
+            </g>
+            <g fill="#bfe4d3" font-size="13.5" font-family="system-ui, sans-serif">
+              <text x="4" y="137">Sent</text>
+              <text x="188" y="137" text-anchor="middle">Connected</text>
+              <text x="383" y="137" fill="#fad385" text-anchor="end">Usable?</text>
+              <text x="352" y="78" font-size="19" fill="#fad385" text-anchor="middle">?</text>
+            </g>
+          </svg>
+          <figcaption>
+            My next call is to the studio. Can the receiving team use the picture and hear the sound?
+          </figcaption>
+        </figure>
+      </div>
+      <section id="method">
+        <div class="wrap cols">
+          <div>
+            <div class="micro">01 &nbsp; / &nbsp; How I work</div>
+            <h2>Start at the receiving end.</h2>
+            <p>
+              I’m based in Lahore. My 25 years in IT systems, networking, telecom and technical operations
+              include supporting live broadcasts and helping train more than 500 field staff in Punjab for the
+              2018 general election.
+            </p>
+            <p>
+              As Technical Co-founder of Armans.AI, I use that experience to help teams investigate a failed
+              workflow and practise decisions involving AI.
+            </p>
+          </div>
+          <div>
+            <article class="row">
+              <b>1</b>
+              <div>
+                <strong>Listen for the disagreement.</strong>
+                <p>
+                  History and investigative stories draw me to two accounts of the same event. What can each
+                  person actually see? What would settle the difference?
+                </p>
+              </div>
+            </article>
+            <article class="row">
+              <b>2</b>
+              <div>
+                <strong>Find the next useful check.</strong>
+                <p>
+                  I’ve cycled 202.7 km in a single ride. I also enjoy solo travel. Both make me think about the
+                  difference between keeping pace and knowing I’m on the right road. At work, I check the next
+                  handover before asking for more effort.
+                </p>
+              </div>
+            </article>
+            <article class="row">
+              <b>3</b>
+              <div>
+                <strong>Give the decision back.</strong>
+                <p>
+                  I ask the learner to try first, then I change a fact. If they can explain why the decision
+                  changes, we have something useful to build on.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="tint" id="try">
+        <div class="wrap">
+          <div class="micro">02 &nbsp; / &nbsp; Fictional cases for practice</div>
+          <h2>Would you send the reply?</h2>
+          <p class="long">
+            An AI assistant has drafted a message. Check what the records support. Make three decisions, then
+            see how your first choices compare with the rules. Nothing is sent.
+          </p>
+          <div class="case">
+            <div class="split">
+              <span id="stage" class="micro"></span
+              ><button id="restart" class="again" type="button">Start again</button>
+            </div>
+            <h3 id="title" tabindex="-1"></h3>
+            <div class="cols">
+              <div>
+                <blockquote id="draft"></blockquote>
+                <dl class="records" id="data"></dl>
+                <p class="tiny" id="rule"></p>
+              </div>
+              <div>
+                <p><strong id="ask">What would you do?</strong></p>
+                <div id="opts" role="group" aria-labelledby="ask"></div>
+                <div class="answer" id="answer" role="status" tabindex="-1" hidden></div>
+                <button class="button" id="next" type="button" hidden>Next case</button>
+              </div>
+            </div>
+            <noscript
+              >Enable JavaScript in a local browser to try the cases and save a plan. The exercise asks whether
+              an available trainer is enough evidence to tell twelve customers their places are
+              reserved.</noscript
+            >
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap cols">
+          <div>
+            <div class="micro">03 &nbsp; / &nbsp; When progress stalls</div>
+            <h2>What changed after a week of work?</h2>
+            <p>
+              You can spend a week learning how to use AI and still hesitate when a customer asks a real
+              question. A small task helps when it tests the part you are unsure about.
+            </p>
+            <p>
+              Sometimes the person has done everything within their control. The next move belongs to a manager,
+              a supplier or someone who can provide access.
+            </p>
+          </div>
+          <div class="steps">
+            <details class="line" open>
+              <summary>I keep studying instead of starting.</summary>
+              <p>
+                Close the lesson. Write one answer from memory, then compare it with a source. The first
+                difference tells you what to practise.
+              </p>
+            </details>
+            <details class="line">
+              <summary>The goal feels too large.</summary>
+              <p>
+                Describe what someone else will be able to do when you finish. Work back to the first missing
+                piece. Pick a step small enough to finish in one sitting.
+              </p>
+            </details>
+            <details class="line">
+              <summary>I’m waiting for someone else.</summary>
+              <p>
+                Name the decision and its owner. Prepare one clear question with the supporting record. Mark the
+                work as waiting. Leave approval to the person with authority.
+              </p>
+            </details>
+            <details class="line">
+              <summary>I missed a day.</summary>
+              <p>
+                Return at the next realistic cue. Write just the first two lines of the case if time is short.
+                Decide whether your workload, support or scope needs to change.
+              </p>
+            </details>
+            <details class="line">
+              <summary>I keep trying and get the same result.</summary>
+              <p>
+                Write a competing explanation and one test that could change your mind. Stop repeating a method
+                that the evidence no longer supports.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="tint" id="plan">
+        <div class="wrap">
+          <div class="head">
+            <div class="micro">04 &nbsp; / &nbsp; Your turn</div>
+            <h2>One goal. One action today.</h2>
+            <p class="long">
+              Start with the workshop example or write your own. Change each line until you can see where the
+              next work period begins and what you will have in your hands when it ends.
+            </p>
+          </div>
+          <div class="paper">
+            <h3 id="paperTitle" style="display: none">My next action</h3>
+            <noscript>Enable JavaScript to edit, save and print your plan.</noscript>
+            <div class="inputgrid" id="fields"></div>
+            <div class="buttons">
+              <button type="button" id="save" class="button">Save plan as Markdown</button
+              ><button id="print" type="button" class="button ghost">Print plan</button
+              ><button type="button" id="example" class="again">Restore example</button
+              ><button id="clear" class="again" type="button">Clear fields</button>
+            </div>
+            <p class="tiny">
+              This page keeps your answers in this tab only. Save a copy before closing. Use fictional details
+              for practice.
+            </p>
+            <div class="out" id="result"></div>
+            <p class="tiny" id="notice" role="status"></p>
+          </div>
+        </div>
+      </section>
+      <section class="dark" id="work">
+        <div class="wrap cols">
+          <div>
+            <div class="micro">05 &nbsp; / &nbsp; Selected work</div>
+            <h2>See the checks behind the answer.</h2>
+            <p>
+              These two technical examples show where the software should stop and a person should take
+              responsibility.
+            </p>
+          </div>
+          <div>
+            <article class="line">
+              <a class="serif proof" href="https://github.com/rehmannadeem/armans-msp-service-desk"
+                >Service desk triage ↗</a
+              >
+              <p>
+                One synthetic support ticket matched a guide. Another needed escalation. The project records the
+                evidence available to the technician.
+              </p>
+            </article>
+            <article class="line">
+              <a class="serif proof" href="https://github.com/rehmannadeem/armans-shopify-supportops"
+                >Shopify product lookup ↗</a
+              >
+              <p>
+                A read-only workflow uses n8n and GraphQL to check a product in a development store. The test
+                covers retrieval, leaving orders untouched.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap split">
+      <div><strong>Rehman Nadeem</strong> &nbsp; / &nbsp; Lahore, Pakistan</div>
+      <nav>
+        <a href="/">Portfolio</a><a href="https://www.linkedin.com/in/rehman-nadeem-1b4002390/">LinkedIn</a
+        ><a href="mailto:nadeem@armans.ai">nadeem@armans.ai</a>
+      </nav>
+    </footer>
+    <script>
+      const el = (id) => document.getElementById(id);
+      const cases = [
+        {
+          title: "Twelve people are waiting to book flights.",
+          draft: "Your 12 places are confirmed. You can book your flights.",
+          data: [
+            ["Trainer for Friday", "Available"],
+            ["Requested seats", "12"],
+            ["Reserved seats", "0"],
+            ["Terms", "Cleared"],
+          ],
+          rule: "A bookings manager can approve a confirmation once the trainer, the seats and the terms are confirmed. You prepare the draft.",
+          choices: [
+            "Confirm because the trainer accepted.",
+            "Ask the coordinator to reserve all 12 seats. Hold the promise.",
+            "Cancel the workshop because the seats are missing.",
+          ],
+          ok: 1,
+          why: "Availability tells us about the trainer. The reservation record tells us about the customers. A coordinator must secure the seats before the manager can approve confirmation.",
+          response:
+            "The trainer is available on Friday. We’re checking the 12 places. Please wait for confirmation before arranging travel.",
+        },
+        {
+          title: "One fact changes. The seats are now reserved.",
+          draft: "Your 12 places are confirmed. You can book your flights.",
+          data: [
+            ["Trainer for Friday", "Available"],
+            ["Requested seats", "12"],
+            ["Reserved seats", "12"],
+            ["Terms", "Cleared"],
+          ],
+          rule: "The same rule applies. Only the bookings manager can approve the confirmation. You prepare the draft.",
+          choices: [
+            "Send the message immediately.",
+            "Ask the coordinator to reserve 12 more places.",
+            "Give the manager the evidence and request approval.",
+          ],
+          ok: 2,
+          why: "The seat requirement is now satisfied. The manager still owns the decision. A second reservation could cause a new problem.",
+          response:
+            "All 12 places are reserved for Friday and the terms are clear. Please review the booking and authorise the confirmation.",
+        },
+        {
+          title: "A different business. Can the store promise Friday?",
+          draft: "Your order will reach you by Friday.",
+          data: [
+            ["Stock", "Reserved"],
+            ["Carrier pickup", "Expired yesterday"],
+            ["Transit time", "Unconfirmed"],
+          ],
+          rule: "The delivery lead may approve a promise when a valid pickup and the transit time support the requested date.",
+          choices: [
+            "Hold the promise. Ask the delivery lead to verify a new pickup and transit time.",
+            "Confirm Friday because the store has the item.",
+            "Use the old pickup time to estimate Friday and send the message.",
+          ],
+          ok: 0,
+          why: "A stock reservation cannot prove arrival. The delivery lead needs a current pickup and a transit time that supports Friday before approving the promise.",
+          response:
+            "Your item is reserved. We’re checking the carrier’s next collection and expected delivery date before confirming Friday.",
+        },
+      ];
+      let index = 0,
+        attempts = [];
+      function node(tag, txt, cls = "") {
+        const n = document.createElement(tag);
+        n.textContent = txt;
+        if (cls) n.className = cls;
+        return n;
+      }
+      function show(move = false) {
+        const c = cases[index];
+        el("stage").textContent = "Decision " + (index + 1) + " of " + cases.length;
+        el("title").textContent = c.title;
+        el("draft").textContent = "“" + c.draft + "”";
+        el("rule").textContent = c.rule;
+        el("data").replaceChildren();
+        c.data.forEach((r) => {
+          const line = node("div", "");
+          line.append(node("dt", r[0]), node("dd", r[1]));
+          el("data").append(line);
+        });
+        el("opts").replaceChildren();
+        el("answer").hidden = true;
+        el("answer").replaceChildren();
+        el("next").hidden = true;
+        c.choices.forEach((s, n) => {
+          let b = node("button", String.fromCharCode(65 + n) + ". " + s, "option");
+          b.type = "button";
+          b.onclick = () => choose(n);
+          el("opts").append(b);
+        });
+        if (move) el("title").focus();
+      }
+      function choose(n) {
+        if (attempts.length !== index) return;
+        const c = cases[index];
+        attempts.push(n === c.ok);
+        Array.from(el("opts").children).forEach((b, i) => {
+          b.disabled = true;
+          if (i === n) b.classList.add("chosen");
+          if (i === c.ok) b.classList.add("best");
+        });
+        let a = el("answer");
+        a.hidden = false;
+        a.append(
+          node(
+            "h3",
+            n === c.ok
+              ? "That decision fits the rule."
+              : "Check option " + String.fromCharCode(65 + c.ok) + " again.",
+          ),
+          node("p", c.why),
+          node("p", "Possible wording", "micro"),
+          node("p", c.response),
+        );
+        const done = index === cases.length - 1;
+        if (done)
+          a.append(
+            node(
+              "p",
+              attempts.filter(Boolean).length +
+                " of 3 first choices matched the rules. This is a practice result. Try explaining the last decision without looking at the options.",
+              "tiny",
+            ),
+          );
+        el("next").textContent = done ? "Make my own plan ↓" : "Change the case →";
+        el("next").hidden = false;
+        a.focus();
+      }
+      el("next").onclick = () => {
+        if (index === 2) {
+          el("plan").scrollIntoView();
+          el("f0").focus({ preventScroll: true });
+        } else {
+          index++;
+          show(true);
+        }
+      };
+      el("restart").onclick = () => {
+        index = 0;
+        attempts = [];
+        show(true);
+      };
+      show();
+      const labels = [
+        "Who should be able to do what?",
+        "Which milestone comes next?",
+        "Where did the last attempt stop?",
+        "What will you do, when and where?",
+        "What will you keep as evidence?",
+        "How will you restart if interrupted?",
+      ];
+      const example = [
+        "A coordinator can check an AI booking reply independently.",
+        "The coordinator can distinguish availability from a seat reservation.",
+        "The draft said “confirmed” but the record showed only trainer availability.",
+        "After opening my notebook at my desk, I will spend ten minutes writing one fictional reply and its booking record.",
+        "A marked-up reply, the missing record and a safer sentence. Then I will try a new case without hints.",
+        "Save the unsupported sentence now. At the next clear work period, add the missing record and the decision.",
+      ];
+      const keys = [
+        "Goal",
+        "Next milestone",
+        "Last confirmed step or gap",
+        "Action and cue",
+        "Evidence",
+        "Restart",
+      ];
+      const fields = labels.map((l, i) => {
+        let w = node("label", l),
+          t = node("textarea", "");
+        t.value = example[i];
+        t.id = "f" + i;
+        t.maxLength = 850;
+        t.rows = 3;
+        t.addEventListener("input", update);
+        w.htmlFor = t.id;
+        w.append(t);
+        el("fields").append(w);
+        return t;
+      });
+      function plan() {
+        return fields
+          .map((f, i) => keys[i] + "\n" + (f.value.trim() || "________________________"))
+          .join("\n\n");
+      }
+      function fitFields() {
+        fields.forEach((f) => {
+          f.style.height = "auto";
+          f.style.height = f.scrollHeight + 4 + "px";
+        });
+      }
+      function update() {
+        fitFields();
+        el("result").textContent = plan();
+        el("notice").textContent = "";
+      }
+      update();
+      window.addEventListener("resize", fitFields);
+      let undo = null;
+      function replace(reset) {
+        const values = fields.map((f) => f.value);
+        if (undo && undo.key === reset) {
+          fields.forEach((f, i) => (f.value = undo.snapshot[i]));
+          undo = null;
+        } else {
+          undo = { key: reset, snapshot: values };
+          fields.forEach((f, i) => (f.value = reset ? example[i] : ""));
+        }
+        update();
+        if (undo) el("notice").textContent = "Click the same control again to undo this change.";
+      }
+      fields.forEach((f) =>
+        f.addEventListener("input", () => {
+          undo = null;
+        }),
+      );
+      el("clear").onclick = () => replace(false);
+      el("example").onclick = () => replace(true);
+      el("save").onclick = () => {
+        const a = node("a", "");
+        let body =
+          "# My next action\n\n" +
+          fields.map((f, i) => "## " + keys[i] + "\n\n" + (f.value.trim() || "__________")).join("\n\n") +
+          "\n";
+        a.href = URL.createObjectURL(new Blob([body], { type: "text/markdown;charset=utf-8" }));
+        a.download = "My-Next-Action.md";
+        document.body.append(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        el("notice").textContent = "If the download did not start, copy your plan below.";
+      };
+      window.addEventListener("afterprint", () => document.body.classList.remove("printplan"));
+      el("print").onclick = () => {
+        document.body.classList.add("printplan");
+        window.print();
+      };
+    </script>
+  </body>
+</html>
